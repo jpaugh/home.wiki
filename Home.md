@@ -31,10 +31,16 @@ Every stitch has both a purpose and a size. Sometimes, the only purpose of a sti
 
 While writing a pattern, you have to be constantly aware of how the stitches are sized compared to each other, and about their size in the real-world: in other words, how they relate to your gauge. Below is a chart that shows the the length and width of each stitch in abstract units. The unit is the same length as a chain stitch, which is also the height of a single crochet.
 
-Stitch | Length | Height
--------|-------|-------
-Slip stitch | 0 | 0
-Chain st. | 1 | 0
-Single crochet| 1 | 1
-Double cr.| 1 | 2
-Trebble cr.| 1 | 3
+Stitch | Length | Height | Purpose
+-------|-------|-------|---------
+Slip stitch | 0 | 0 | Join two ends; join one piece to the side of another.
+Chain st. | 1 | 0 | Foundation of the first row; bridge across a gap; or move across a distance
+Single crochet| 1 | 1 | Take up 1 unit of space, horizontally and vertically
+Double cr.| 1 | 2 | Take up 1 unit of space horizontally, and 2 units vertically
+Trebble cr.| 1 | 3 | Take up 3 units of vertical space
+
+Right away, this gives us some insight into the pattern design process. Earlier we asked, *Why does every new row of single crochet start with two chains?* Instead, we can flip the question and ask, *If I'm finishing up a row of single, how do I get to the next row to get started?*
+
+We could try adding a single crochet on top of the current stitch, but the top corner gets squished down, because it's attached to the bottom corner. Before we can add a single crochet, we first need to somehow "move" up by one row height. So, we add a chain stitch to increase our height. Now, the hook is at the right height, but the chain stitch is blocking us from inserting the hook into the first stitch underneath the new row (the last stitch from the previous row).
+
+So, we can add another chain stitch to move over the second stitch below, and insert a single crochet there. Now, the two chains, combined, have the length and width of a single crochet, and we've positioned the hook correctly to continue the row.
